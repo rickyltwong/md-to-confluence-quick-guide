@@ -37,9 +37,9 @@ CONFLUENCE_PARENT=""
 To find a page's exact title from its URL, replace `+` with spaces:
 
 ```
-https://kcniconfluence.camh.ca/.../pages/182780546/Standard+Operating+Procedures
-                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                                                   Title = "Standard Operating Procedures"
+https://kcniconfluence.camh.ca/.../pages/182780636/Quick+Guides
+                                                   ^^^^^^^^^^^^
+                                                   Title = "Quick Guides"
 ```
 
 ### Write your docs

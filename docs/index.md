@@ -91,10 +91,10 @@ docs/
     authentication.md     --> child of "api/index.md"
 ```
 
-On Confluence (with `CONFLUENCE_PARENT="Standard Operating Procedures"`):
+On Confluence (with `CONFLUENCE_PARENT="Quick Guides"`):
 
 ```
-Standard Operating Procedures        <-- existing page (not touched)
+Quick Guides                          <-- existing page (not touched)
   +-- My Docs Root                   <-- docs/index.md
         +-- Troubleshooting          <-- docs/troubleshooting.md
         +-- Setup Guide              <-- docs/setup/index.md
