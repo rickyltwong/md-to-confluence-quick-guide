@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(git rev-parse --show-toplevel)"
+SCRIPT="$ROOT_DIR/scripts/publish.sh"
+
+if [ -x "$SCRIPT" ]; then
+  "$SCRIPT"
+else
+  echo "publish.sh not executable or missing at $SCRIPT" >&2
+fi
